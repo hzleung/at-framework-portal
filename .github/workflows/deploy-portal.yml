@@ -1,0 +1,63 @@
+name: Deploy AT Framework Portal to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      # The build script bakes in --base-href /at-framework-portal/,
+      # matching this repository's GitHub Pages sub-path. If the
+      # repository is renamed, update the build script in package.json.
+      - name: Build portal
+        run: npm run build
+
+      # SPA fallback: GitHub Pages serves 404.html for unknown paths,
+      # so deep links like /architecture boot the Angular app instead
+      # of showing a GitHub 404 page.
+      - name: Add SPA fallback
+        run: cp dist/at-framework-portal/browser/index.html dist/at-framework-portal/browser/404.html
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/at-framework-portal/browser
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
