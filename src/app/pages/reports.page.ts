@@ -57,7 +57,19 @@ import { Component } from '@angular/core';
             ><small>Example failure report and diagnostic presentation</small>
           </div>
           <strong>↗</strong></a
-        >
+        ><a
+          href="https://hzleung.github.io/risk-ops-at/performance/"
+          target="_blank"
+          rel="noreferrer"
+          ><span class="report-icon">◔</span>
+          <div>
+            <b>Performance evidence</b
+            ><small
+              >Lighthouse 82 · LCP 1.8s · k6 p95 1.03ms · 0% errors (local POC, 23 Dec 2026)</small
+            >
+          </div>
+          <strong>↗</strong>
+        </a>
       </div>
       <div class="section-heading compact">
         <div>
