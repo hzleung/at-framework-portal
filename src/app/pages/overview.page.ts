@@ -130,7 +130,7 @@ import { RouterLink } from '@angular/router';
             <div><strong>8</strong><small>Passed</small></div>
             <div><strong>0</strong><small>Failed</small></div>
             <div>
-              <strong>~28<span>s</span></strong
+              <strong>12.2<span>s</span></strong
               ><small>Total duration</small>
             </div>
           </div>

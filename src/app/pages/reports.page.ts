@@ -29,7 +29,7 @@ import { Component } from '@angular/core';
           <div><strong>08</strong><span>Executed</span></div>
           <div><strong>08</strong><span>Passed</span></div>
           <div><strong>00</strong><span>Failed</span></div>
-          <div><strong>~28s</strong><span>Duration</span></div>
+          <div><strong>12.2s</strong><span>Duration</span></div>
           <div class="report-bar"><span></span></div>
           <small>100% passed in this sample run</small>
         </div>
