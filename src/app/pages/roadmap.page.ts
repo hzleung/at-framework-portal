@@ -47,17 +47,17 @@ import { Component } from '@angular/core';
         </article>
         <article class="roadmap-card">
           <div class="roadmap-phase">PHASE 03 <span>NON-FUNCTIONAL</span></div>
-          <h3>Performance & security testing</h3>
+          <h3>Performance testing</h3>
           <p>
-            Introduce measurable non-functional quality signals into the same delivery workflow.
+            Measurable non-functional quality signals with automated gates and published evidence.
           </p>
           <ul>
-            <li>k6 API load, stress, spike and soak tests</li>
-            <li>Lighthouse and Web Vitals monitoring</li>
-            <li>OWASP ZAP security scanning</li>
-            <li>Quality thresholds and trend reporting</li>
+            <li>k6 stepped load and mixed read/write scenarios</li>
+            <li>Lighthouse budgets for local and production builds</li>
+            <li>Per-endpoint p95 gates and time-series dashboard reports</li>
+            <li>Stress, spike and soak tests pending a real SIT environment</li>
           </ul>
-          <span class="roadmap-state planned">PLANNED</span>
+          <span class="roadmap-state">POC DONE</span>
         </article>
         <article class="roadmap-card">
           <div class="roadmap-phase">PHASE 04 <span>INTELLIGENCE</span></div>
@@ -67,6 +67,7 @@ import { Component } from '@angular/core';
             and reviewable.
           </p>
           <ul>
+            <li>OWASP ZAP security scanning (planned)</li>
             <li>Requirement-to-test scenario suggestions</li>
             <li>Test data and edge-case recommendations</li>
             <li>Failure clustering and diagnostic summaries</li>

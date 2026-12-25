@@ -150,6 +150,11 @@ import { RouterLink } from '@angular/router';
             target="_blank"
             rel="noreferrer"
             >Failure demo ↗</a
+          ><a
+            href="https://hzleung.github.io/risk-ops-at/performance/"
+            target="_blank"
+            rel="noreferrer"
+            >Performance evidence ↗</a
           >
         </div>
       </div>
@@ -163,7 +168,8 @@ import { RouterLink } from '@angular/router';
         <div class="tech-list">
           <span>Java 21</span><span>JUnit 6</span><span>Cucumber</span><span>Playwright</span
           ><span>REST Assured</span><span>HikariCP</span><span>Testcontainers</span
-          ><span>Allure</span><span>Maven</span><span>Jenkins</span>
+          ><span>Allure</span><span>k6</span><span>Lighthouse</span><span>Maven</span
+          ><span>Jenkins</span>
         </div>
       </div>
     </section>
@@ -171,14 +177,12 @@ import { RouterLink } from '@angular/router';
       <div>
         <div class="eyebrow">WHAT'S NEXT</div>
         <h2>Designed to evolve<br />with testing needs.</h2>
-        <p>
-          Expand from functional confidence to performance, security and AI-assisted quality
-          engineering.
-        </p>
+        <p>Performance POC is in place; next are security and AI-assisted quality engineering.</p>
       </div>
       <div class="roadmap-items">
         <div>
-          <b>01</b><span>Performance testing</span><small>k6 · Web Vitals · API load</small>
+          <b>01</b><span>Performance testing — POC done</span
+          ><small>k6 load & mixed · Lighthouse budgets · dashboard reports</small>
         </div>
         <div><b>02</b><span>Security testing</span><small>OWASP ZAP · Risk checks</small></div>
         <div>

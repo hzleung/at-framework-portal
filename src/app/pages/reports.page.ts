@@ -65,7 +65,8 @@ import { Component } from '@angular/core';
           <div>
             <b>Performance evidence</b
             ><small
-              >Lighthouse 82 · LCP 1.8s · k6 p95 1.03ms · 0% errors (local POC, 23 Dec 2026)</small
+              >Production Lighthouse 90 · k6 mixed p95 1.61ms read / 1.19ms write · 0% errors (24
+              Dec 2026)</small
             >
           </div>
           <strong>↗</strong>
@@ -82,7 +83,10 @@ import { Component } from '@angular/core';
         <i>→</i>
         <div><b>02</b><strong>Collect results</strong><small>JUnit · Cucumber · Allure</small></div>
         <i>→</i>
-        <div><b>03</b><strong>Publish artifacts</strong><small>Jenkins archive</small></div>
+        <div>
+          <b>03</b><strong>Publish evidence</strong
+          ><small>GitHub Pages · Jenkins template ready</small>
+        </div>
         <i>→</i>
         <div><b>04</b><strong>Review insights</strong><small>Allure report</small></div>
       </div>

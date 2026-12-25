@@ -59,6 +59,11 @@ import { Component } from '@angular/core';
           <b>Execution & Reporting</b
           ><span>JUnit XML · Cucumber JSON · Allure Results · CI Artifacts</span>
         </div>
+        <div class="down-arrow">↓</div>
+        <div class="arch-box report-box">
+          <b>performance/</b
+          ><span>k6 Load & Mixed Scenarios · Lighthouse Budgets · Gates · Dashboard Reports</span>
+        </div>
       </div>
       <div class="section-heading compact">
         <div>
@@ -106,6 +111,13 @@ import { Component } from '@angular/core';
             Jenkins pipeline example runs suites and archives test outputs and Allure artifacts.
           </p>
         </article>
+        <article class="detail-card">
+          <h3>performance/</h3>
+          <p>
+            Standalone performance pillar beside the functional modules: k6 API load testing and
+            Lighthouse page-performance budgets, published as gated evidence reports.
+          </p>
+        </article>
       </div>
       <div class="callout">
         <b>Execution model</b>
@@ -116,4 +128,4 @@ import { Component } from '@angular/core';
       </div>
     </section>`,
 })
-export class ArchitecturePage { }
+export class ArchitecturePage {}

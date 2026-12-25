@@ -62,6 +62,7 @@ import { Component } from '@angular/core';
                 <li>Page Object Model structure</li>
                 <li>Dashboard and case workflow validation</li>
                 <li>Screenshot, trace and video capture on UI failure</li>
+                <li>Lighthouse budgets and Core Web Vitals (local and production builds)</li>
               </ul>
             </div>
             <div>
@@ -70,7 +71,7 @@ import { Component } from '@angular/core';
                 <li>Cross-browser and viewport coverage</li>
                 <li>Visual regression testing</li>
                 <li>Accessibility checks</li>
-                <li>Lighthouse and Core Web Vitals integration</li>
+                <li>Lighthouse user-flow and interaction metrics</li>
                 <li>More resilient locator and wait strategies</li>
               </ul>
             </div>
@@ -97,6 +98,7 @@ import { Component } from '@angular/core';
                 <li>Health, list, get, create and transition operations</li>
                 <li>Status and response-body assertions</li>
                 <li>JSON Schema validation</li>
+                <li>k6 stepped load and mixed read/write testing with per-endpoint p95 gates</li>
               </ul>
             </div>
             <div>
@@ -105,7 +107,7 @@ import { Component } from '@angular/core';
                 <li>OpenAPI-driven contract validation</li>
                 <li>Authentication and authorization matrix</li>
                 <li>Negative, boundary and error response coverage</li>
-                <li>k6 load, stress, spike and soak testing</li>
+                <li>k6 stress, spike and soak testing in a real SIT environment</li>
               </ul>
             </div>
           </div>
