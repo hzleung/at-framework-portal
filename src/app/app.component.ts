@@ -12,9 +12,9 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
       <nav>
         <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="active"
           >Overview</a
-        ><a routerLink="/architecture" routerLinkActive="active">Architecture</a
         ><a routerLink="/capabilities" routerLinkActive="active">Capabilities</a
         ><a routerLink="/reports" routerLinkActive="active">Reports</a
+        ><a routerLink="/architecture" routerLinkActive="active">Architecture</a
         ><a routerLink="/roadmap" routerLinkActive="active">Roadmap</a>
       </nav>
       <a
@@ -33,8 +33,8 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
           <p>Modular automation. Observable quality.</p>
         </div>
         <div class="footer-links">
-          <a routerLink="/architecture">Architecture</a
-          ><a routerLink="/capabilities">Capabilities</a><a routerLink="/reports">Reports</a
+          <a routerLink="/capabilities">Capabilities</a><a routerLink="/reports">Reports</a
+          ><a routerLink="/architecture">Architecture</a
           ><a href="https://github.com/hzleung/risk-ops-at" target="_blank" rel="noreferrer"
             >GitHub ↗</a
           >

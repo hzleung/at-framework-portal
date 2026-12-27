@@ -23,13 +23,14 @@ import { Component } from '@angular/core';
       <div class="roadmap-timeline">
         <article class="roadmap-card current">
           <div class="roadmap-phase">BASELINE <span>POC FOUNDATION</span></div>
-          <h3>Functional automation foundation</h3>
-          <p>Establish consistent test execution and reporting across four test dimensions.</p>
+          <h3>AT and PT demonstration foundation</h3>
+          <p>Demonstrate three functional AT areas and two performance testing options.</p>
           <ul>
             <li>BDD-driven scenario organization</li>
             <li>UI, API and database automation modules</li>
             <li>Shared configuration and test utilities</li>
-            <li>Allure reporting and Jenkins pipeline example</li>
+            <li>Allure for AT and separate K6/Lighthouse performance evidence</li>
+            <li>Jenkins pipeline template prepared; live Jenkins execution pending</li>
           </ul>
           <span class="roadmap-state">CURRENT POC</span>
         </article>
@@ -46,18 +47,19 @@ import { Component } from '@angular/core';
           <span class="roadmap-state planned">PLANNED</span>
         </article>
         <article class="roadmap-card">
-          <div class="roadmap-phase">PHASE 03 <span>NON-FUNCTIONAL</span></div>
-          <h3>Performance testing</h3>
+          <div class="roadmap-phase">PHASE 03 <span>PROJECT CREATION</span></div>
+          <h3>Project creation CLI</h3>
           <p>
-            Measurable non-functional quality signals with automated gates and published evidence.
+            Build a separate CLI project that creates runnable AT projects from selected framework
+            capabilities.
           </p>
           <ul>
-            <li>k6 stepped load and mixed read/write scenarios</li>
-            <li>Lighthouse budgets for local and production builds</li>
-            <li>Per-endpoint p95 gates and time-series dashboard reports</li>
-            <li>Stress, spike and soak tests pending a real SIT environment</li>
+            <li>Select API, UI, DB, K6 and Lighthouse capabilities</li>
+            <li>Generate the matching dependencies, configuration and examples</li>
+            <li>Include Allure for AT and native performance reports</li>
+            <li>Generate a Jenkins pipeline for selected capabilities</li>
           </ul>
-          <span class="roadmap-state">POC DONE</span>
+          <span class="roadmap-state planned">PLANNED</span>
         </article>
         <article class="roadmap-card">
           <div class="roadmap-phase">PHASE 04 <span>INTELLIGENCE</span></div>

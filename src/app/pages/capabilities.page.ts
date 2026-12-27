@@ -1,90 +1,22 @@
 import { Component } from '@angular/core';
+
 @Component({
   standalone: true,
   template: `<section class="page-hero">
       <div class="container">
-        <div class="eyebrow light">QUALITY DIMENSIONS / 02</div>
+        <div class="eyebrow light">CAPABILITIES / AT + PT</div>
         <h1>Testing capabilities</h1>
         <p>
-          Four complementary test dimensions share a consistent execution model, from business
-          workflow validation to underlying data checks.
+          The framework POC covers three functional testing areas and two performance testing
+          options. Business workflows can combine multiple functional areas.
         </p>
       </div>
     </section>
     <section class="section container">
       <div class="capability-detail">
-        <div class="cap-number">01</div>
+        <div class="cap-number violet-text">01</div>
         <div>
-          <div class="eyebrow">BUSINESS WORKFLOW</div>
-          <h2>Business Logic Testing</h2>
-          <p class="lead">
-            Validate business rules and process outcomes through readable, behavior-oriented
-            scenarios.
-          </p>
-          <div class="two-col">
-            <div>
-              <h3>POC demonstrated</h3>
-              <ul>
-                <li>Case creation and retrieval workflows</li>
-                <li>State transition and acceptance behavior</li>
-                <li>Cross-layer UI and API workflow</li>
-                <li>Scenario-level assertions and polling for eventual consistency</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Extension direction</h3>
-              <ul>
-                <li>Rule matrices and decision-table coverage</li>
-                <li>Requirements-to-scenario traceability</li>
-                <li>Boundary and negative-path scenarios</li>
-                <li>Business data variation and reusable fixtures</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tag-row">
-            <span>Cucumber</span><span>Gherkin</span><span>Awaitility</span>
-          </div>
-        </div>
-      </div>
-      <div class="capability-detail">
-        <div class="cap-number teal-text">02</div>
-        <div>
-          <div class="eyebrow">USER EXPERIENCE</div>
-          <h2>UI Automation</h2>
-          <p class="lead">
-            Automate browser journeys with reusable page abstractions and diagnostic evidence.
-          </p>
-          <div class="two-col">
-            <div>
-              <h3>POC demonstrated</h3>
-              <ul>
-                <li>Playwright browser lifecycle management</li>
-                <li>Page Object Model structure</li>
-                <li>Dashboard and case workflow validation</li>
-                <li>Screenshot, trace and video capture on UI failure</li>
-                <li>Lighthouse budgets and Core Web Vitals (local and production builds)</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Extension direction</h3>
-              <ul>
-                <li>Cross-browser and viewport coverage</li>
-                <li>Visual regression testing</li>
-                <li>Accessibility checks</li>
-                <li>Lighthouse user-flow and interaction metrics</li>
-                <li>More resilient locator and wait strategies</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tag-row">
-            <span>Playwright</span><span>Page Object</span><span>Trace Viewer</span>
-          </div>
-        </div>
-      </div>
-      <div class="capability-detail">
-        <div class="cap-number violet-text">03</div>
-        <div>
-          <div class="eyebrow">SERVICE VALIDATION</div>
+          <div class="eyebrow">AT / API</div>
           <h2>API Testing</h2>
           <p class="lead">
             Verify service behavior, response structures and API contracts independently or as part
@@ -94,11 +26,10 @@ import { Component } from '@angular/core';
             <div>
               <h3>POC demonstrated</h3>
               <ul>
-                <li>Reusable API client and endpoint client</li>
+                <li>Reusable API and endpoint clients</li>
                 <li>Health, list, get, create and transition operations</li>
-                <li>Status and response-body assertions</li>
-                <li>JSON Schema validation</li>
-                <li>k6 stepped load and mixed read/write testing with per-endpoint p95 gates</li>
+                <li>Status, response-body and JSON Schema assertions</li>
+                <li>API setup and verification in cross-layer scenarios</li>
               </ul>
             </div>
             <div>
@@ -106,20 +37,49 @@ import { Component } from '@angular/core';
               <ul>
                 <li>OpenAPI-driven contract validation</li>
                 <li>Authentication and authorization matrix</li>
-                <li>Negative, boundary and error response coverage</li>
-                <li>k6 stress, spike and soak testing in a real SIT environment</li>
+                <li>Negative and boundary response coverage</li>
               </ul>
             </div>
           </div>
           <div class="tag-row">
-            <span>REST Assured</span><span>Jackson</span><span>JSON Schema</span>
+            <span>REST Assured</span><span>JSON Schema</span><span>JUnit · Cucumber</span>
           </div>
         </div>
       </div>
       <div class="capability-detail">
-        <div class="cap-number amber-text">04</div>
+        <div class="cap-number teal-text">02</div>
         <div>
-          <div class="eyebrow">DATA INTEGRITY</div>
+          <div class="eyebrow">AT / UI</div>
+          <h2>UI Automation</h2>
+          <p class="lead">
+            Automate browser journeys with reusable page abstractions and failure diagnostics.
+          </p>
+          <div class="two-col">
+            <div>
+              <h3>POC demonstrated</h3>
+              <ul>
+                <li>Playwright browser lifecycle management</li>
+                <li>Page Object Model for dashboard and case flows</li>
+                <li>Screenshot, trace and video capture on UI failure</li>
+                <li>UI steps in cross-layer business scenarios</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Extension direction</h3>
+              <ul>
+                <li>Cross-browser and viewport coverage</li>
+                <li>Visual regression and accessibility checks</li>
+                <li>More resilient locator and wait strategies</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tag-row"><span>Playwright</span><span>Page Object</span><span>Trace Viewer</span></div>
+        </div>
+      </div>
+      <div class="capability-detail">
+        <div class="cap-number amber-text">03</div>
+        <div>
+          <div class="eyebrow">AT / DB</div>
           <h2>Database Testing</h2>
           <p class="lead">
             Validate persistence, audit behavior and transactional outcomes through direct database
@@ -129,8 +89,8 @@ import { Component } from '@angular/core';
             <div>
               <h3>POC demonstrated</h3>
               <ul>
-                <li>JDBC access with HikariCP connection pool</li>
-                <li>PostgreSQL 16 Testcontainers demo database</li>
+                <li>JDBC access with HikariCP connection pooling</li>
+                <li>Isolated PostgreSQL 16 Testcontainers database</li>
                 <li>Insert, update and query operations</li>
                 <li>Audit record and transaction validation</li>
               </ul>
@@ -141,21 +101,77 @@ import { Component } from '@angular/core';
                 <li>Data integrity and referential checks</li>
                 <li>Concurrent transaction validation</li>
                 <li>Audit completeness and reconciliation</li>
-                <li>SQL performance and migration testing</li>
               </ul>
             </div>
           </div>
-          <div class="tag-row">
-            <span>JDBC</span><span>HikariCP</span><span>Testcontainers</span><span>PostgreSQL</span>
+          <div class="tag-row"><span>JDBC</span><span>PostgreSQL</span><span>Testcontainers</span></div>
+        </div>
+      </div>
+      <div class="capability-detail">
+        <div class="cap-number violet-text">04</div>
+        <div>
+          <div class="eyebrow">PT / K6</div>
+          <h2>API Load Testing</h2>
+          <p class="lead">
+            Measure API response times and errors under controlled load with repeatable scenarios.
+          </p>
+          <div class="two-col">
+            <div>
+              <h3>POC demonstrated</h3>
+              <ul>
+                <li>Smoke and stepped-load profiles</li>
+                <li>Mixed read/write workload with per-endpoint p95 gates</li>
+                <li>Summary JSON and HTML performance evidence</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Extension direction</h3>
+              <ul>
+                <li>Stress, spike and soak profiles</li>
+                <li>Runs against a dedicated SIT environment</li>
+                <li>Environment-specific thresholds</li>
+              </ul>
+            </div>
           </div>
+          <div class="tag-row"><span>k6</span><span>p95 gates</span><span>Load profiles</span></div>
+        </div>
+      </div>
+      <div class="capability-detail">
+        <div class="cap-number amber-text">05</div>
+        <div>
+          <div class="eyebrow">PT / LIGHTHOUSE</div>
+          <h2>Web Performance</h2>
+          <p class="lead">
+            Track page speed and Core Web Vitals against configured performance budgets.
+          </p>
+          <div class="two-col">
+            <div>
+              <h3>POC demonstrated</h3>
+              <ul>
+                <li>Dashboard audits on local and hosted demo environments</li>
+                <li>Lighthouse HTML and JSON reports</li>
+                <li>Budgets for LCP, CLS and TBT</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Extension direction</h3>
+              <ul>
+                <li>Additional routes and user flows</li>
+                <li>Budget tuning for each target environment</li>
+                <li>Accessibility and interaction coverage</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tag-row"><span>Lighthouse</span><span>Core Web Vitals</span><span>Budgets</span></div>
         </div>
       </div>
       <div class="note-panel">
-        <b>POC scope clarification</b>
+        <b>POC scope</b>
         <p>
-          The database capability was validated against an isolated PostgreSQL container and demo
-          tables. No production banking system or real business database was accessed. POC scenarios
-          demonstrate framework mechanics, not production business coverage.
+          Functional scenarios use demo data and the database checks use an isolated PostgreSQL
+          container. K6 ran against the local demo service; Lighthouse has local and hosted demo
+          results. These results demonstrate framework mechanics, not production business coverage
+          or capacity.
         </p>
       </div>
     </section>`,

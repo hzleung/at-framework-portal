@@ -70,11 +70,16 @@ One-time setup:
 
 ## Content accuracy
 
-The execution snapshot (8 scenarios, 8 passed, approximately 28 seconds)
-is POC evidence from a demo system with fake data, verified against the
-published Allure report. Database testing was demonstrated against an
-isolated PostgreSQL Testcontainers database; no production banking
-database was accessed. Jenkins CI is a prepared template, not yet run
-on a real Jenkins. Roadmap items are future directions, not implemented
-capabilities. When the POC numbers change, update the Overview and
-Reports pages together with the published report.
+The functional execution snapshot is POC evidence from a demo system with
+fake data: 8 scenarios passed, 0 failed, and 25.2 seconds total duration,
+recorded by the generated Allure report on 23 Dec 2026. The performance
+snapshot is dated 24 Dec 2026: local K6 mixed testing recorded 3,602
+requests, p95 1.61 ms for list and 1.19 ms for create, with 0% failed
+requests; Lighthouse scored 82 on the local dashboard and 89 on the hosted
+dashboard. These measurements come from different demo environments and
+are not production capacity claims. Database testing was demonstrated
+against an isolated PostgreSQL Testcontainers database; no production
+banking database was accessed. Jenkins CI is a prepared template, not yet
+run on a real Jenkins. Roadmap items are future directions, not implemented
+capabilities. The Overview and Reports pages read their displayed snapshot
+metrics from `src/app/data/poc-evidence.ts`.

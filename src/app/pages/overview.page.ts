@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { pocEvidence } from '../data/poc-evidence';
+
 @Component({
   standalone: true,
   imports: [RouterLink],
@@ -123,20 +125,27 @@ import { RouterLink } from '@angular/router';
         <div class="evidence-main">
           <div class="evidence-top">
             <span class="status-dot"></span> LATEST POC EXECUTION
-            <span class="evidence-date">20 DEC 2026</span>
+            <span class="evidence-date">{{ pocEvidence.functional.reportDate }}</span>
           </div>
           <div class="metric-row">
-            <div><strong>8</strong><small>Scenarios executed</small></div>
-            <div><strong>8</strong><small>Passed</small></div>
-            <div><strong>0</strong><small>Failed</small></div>
             <div>
-              <strong>12.2<span>s</span></strong
+              <strong>{{ pocEvidence.functional.scenarios }}</strong><small>Scenarios executed</small>
+            </div>
+            <div>
+              <strong>{{ pocEvidence.functional.passed }}</strong><small>Passed</small>
+            </div>
+            <div>
+              <strong>{{ pocEvidence.functional.failed }}</strong><small>Failed</small>
+            </div>
+            <div>
+              <strong>{{ pocEvidence.functional.durationSeconds }}<span>s</span></strong
               ><small>Total duration</small>
             </div>
           </div>
           <div class="progress-track"><span></span></div>
           <p class="evidence-note">
-            POC sample execution only. Results are not a measure of production business coverage.
+            Demo POC evidence only: fake data, isolated Testcontainers DB, local K6, and hosted
+            Lighthouse. The Jenkins pipeline template has not yet run on a live Jenkins server.
           </p>
         </div>
         <div class="evidence-side">
@@ -177,14 +186,16 @@ import { RouterLink } from '@angular/router';
       <div>
         <div class="eyebrow">WHAT'S NEXT</div>
         <h2>Designed to evolve<br />with testing needs.</h2>
-        <p>Performance POC is in place; next are security and AI-assisted quality engineering.</p>
+        <p>
+          AT and PT POCs are in place. The next planned step is a separate project creation CLI.
+        </p>
       </div>
       <div class="roadmap-items">
         <div>
-          <b>01</b><span>Performance testing — POC done</span
-          ><small>k6 load & mixed · Lighthouse budgets · dashboard reports</small>
+          <b>01</b><span>Project creation CLI</span
+          ><small>Generate projects with selected AT and PT capabilities</small>
         </div>
-        <div><b>02</b><span>Security testing</span><small>OWASP ZAP · Risk checks</small></div>
+        <div><b>02</b><span>Functional coverage</span><small>Contracts · edge cases · data integrity</small></div>
         <div>
           <b>03</b><span>AI-assisted testing</span><small>Test design · Failure analysis</small>
         </div>
@@ -193,4 +204,6 @@ import { RouterLink } from '@angular/router';
     </section>
   `,
 })
-export class OverviewPage {}
+export class OverviewPage {
+  readonly pocEvidence = pocEvidence;
+}
